@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Tejas 👋
 
-<!--
-**codeittejas/codeittejas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend & Cloud Engineer | Python | Go | AWS
 
-Here are some ideas to get you started:
+I'm a software engineer with 9 years of experience building backend applications, REST APIs, microservices, and cloud-based solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving backend engineering problems, designing reliable systems, and automating cloud infrastructure.
+
+## 🛠️ Technical Skills
+
+**Languages**
+- Python
+- Go
+
+**Backend Development**
+- FastAPI
+- REST APIs
+- Microservices
+
+**Databases**
+- PostgreSQL
+- Redis
+
+**Cloud & DevOps**
+- AWS
+- Docker
+- GitHub Actions
+- CI/CD
+- Terraform
+
+## 💻 Areas of Interest
+
+- Backend API development
+- Distributed systems and microservices
+- Cloud-native application development
+- AWS infrastructure and automation
+- Backend performance and reliability
+
+## 🚀 Featured Projects
+
+Project demonstrations are being prepared. Check back soon!
+
+## 🤝 Open to Collaboration
+
+Interested in backend development, API integrations, cloud engineering, and practical software projects.
+
+## 📫 Connect
+
+- GitHub: [@codeittejas](https://github.com/codeittejas)
+- LinkedIn: [Add your LinkedIn URL]
+
